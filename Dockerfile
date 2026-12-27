@@ -21,7 +21,7 @@ RUN echo ">> install distro packages ..." && \
     apt -y install bash-completion sudo wget make git python3 build-essential \
         cmake gcc-multilib g++-multilib \
         libx11-dev libxext-dev libxrandr-dev libxcursor-dev \
-        libxfixes-dev libxi-dev libxss-dev libasound2-dev \
+        libxfixes-dev libxi-dev libxss-dev libxtst-dev libasound2-dev \
         libudev-dev libgl-dev libdbus-1-dev \
         libwayland-dev libxkbcommon-dev wayland-protocols libdecor-0-dev libegl-dev \
         libshaderc-dev glslang-dev spirv-tools libspirv-cross-c-shared-dev \
